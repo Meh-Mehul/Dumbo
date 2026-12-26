@@ -1,0 +1,11 @@
+# Dumbo needs Python 3.10 or newer.
+# Install with:  pip install -r requirements.txt
+
+certifi                 # root certificates for web search
+httpx>=0.28.1,<1        # streaming chat completions; httpx 1.0 is not out yet and will break
+prompt_toolkit>=3.0.43  # the prompt, the key bindings and the Shift+Enter escape sequence
+rich>=13.9              # markdown, tables and the live spinner
+
+# Only needed to run the tests. pytest is left out of the PyInstaller build on purpose:
+#   pip install pytest
+# pytest>=8
